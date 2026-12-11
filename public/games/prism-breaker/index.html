@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prism Breaker</title>
+  <link rel="stylesheet" href="/games/shared/game-base.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <div class="game-hud">
+      <div class="hud-group">
+        <div class="hud-stat"><span class="hud-label">Score</span><span id="scoreVal" class="hud-value">0</span></div>
+        <div class="hud-stat"><span class="hud-label">Stage</span><span id="stageVal" class="hud-value">1 / 4</span></div>
+        <div class="hud-stat"><span class="hud-label">Lives</span><span id="livesVal" class="hud-value">3</span></div>
+      </div>
+      <div class="hud-actions">
+        <div class="hud-stat"><span class="hud-label">Best</span><span id="bestVal" class="hud-value">0</span></div>
+        <button id="pauseBtn" class="hud-btn" type="button">Pause</button>
+        <button id="muteBtn" class="hud-btn" type="button">Sound On</button>
+      </div>
+    </div>
+    <div class="stage-wrap">
+      <canvas id="canvas" class="game-canvas"></canvas>
+
+      <div id="titleOverlay" class="overlay">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Arcade · 4 Hand-Tuned Stages</div>
+          <h1 class="overlay-title">Prism Breaker</h1>
+          <p class="overlay-desc">Shatter layered geometric walls with a kinetic chrome orb. Catch falling modifiers for Multi-Ball, Wide Paddle, and Slow Motion.</p>
+          <button id="startBtn" class="btn-primary" type="button">Start Game</button>
+        </div>
+      </div>
+
+      <div id="pauseOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 class="overlay-title">Paused</h2>
+          <p class="overlay-desc">Click resume or press P to jump back in.</p>
+          <button id="resumeBtn" class="btn-primary" type="button">Resume</button>
+        </div>
+      </div>
+
+      <div id="overOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <div id="overKicker" class="overlay-kicker">Game Over</div>
+          <h2 id="overTitle" class="overlay-title">Out of Orbs</h2>
+          <div class="overlay-stats">
+            <div><div class="overlay-stat-label">Score</div><div id="finalScore" class="overlay-stat-value">0</div></div>
+            <div><div class="overlay-stat-label">Stage Reached</div><div id="finalStage" class="overlay-stat-value">1</div></div>
+          </div>
+          <button id="restartBtn" class="btn-primary" type="button">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/games/shared/audio.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

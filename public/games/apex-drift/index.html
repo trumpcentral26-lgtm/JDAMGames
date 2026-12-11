@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Drift</title>
+  <link rel="stylesheet" href="/games/shared/game-base.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <div class="game-hud">
+      <div class="hud-group">
+        <div class="hud-stat"><span class="hud-label">Score</span><span id="scoreVal" class="hud-value">0</span></div>
+        <div class="hud-stat"><span class="hud-label">Speed</span><span id="speedVal" class="hud-value">140 km/h</span></div>
+        <div class="hud-stat"><span class="hud-label">Combo</span><span id="comboVal" class="hud-value">1x</span></div>
+        <div class="hud-stat nitro-stat">
+          <span class="hud-label">Nitro</span>
+          <div class="nitro-bar"><div id="nitroFill" class="nitro-fill"></div></div>
+        </div>
+      </div>
+      <div class="hud-actions">
+        <div class="hud-stat"><span class="hud-label">Best</span><span id="bestVal" class="hud-value">0</span></div>
+        <button id="pauseBtn" class="hud-btn" type="button">Pause</button>
+        <button id="muteBtn" class="hud-btn" type="button">Sound On</button>
+      </div>
+    </div>
+
+    <div class="stage-wrap">
+      <canvas id="canvas" class="game-canvas"></canvas>
+
+      <div class="touch-controls">
+        <div style="display:flex;gap:8px;">
+          <button id="touchLeft" class="touch-btn" type="button">Left</button>
+          <button id="touchRight" class="touch-btn" type="button">Right</button>
+        </div>
+        <button id="touchNitro" class="touch-btn" type="button">Nitro</button>
+      </div>
+
+      <div id="titleOverlay" class="overlay">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Racing · 4-Lane Highway</div>
+          <h1 class="overlay-title">Apex Drift</h1>
+          <p class="overlay-desc">Weave through midnight expressway traffic. Pass closely to trigger near-miss combos and fill your nitro reserve.</p>
+          <button id="startBtn" class="btn-primary" type="button">Start Race</button>
+        </div>
+      </div>
+
+      <div id="pauseOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 class="overlay-title">Race Paused</h2>
+          <p class="overlay-desc">Press P or click below to resume your run.</p>
+          <button id="resumeBtn" class="btn-primary" type="button">Resume</button>
+        </div>
+      </div>
+
+      <div id="overOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Run Complete</div>
+          <h2 class="overlay-title">Collision</h2>
+          <div class="overlay-stats">
+            <div><div class="overlay-stat-label">Final Score</div><div id="finalScore" class="overlay-stat-value">0</div></div>
+            <div><div class="overlay-stat-label">Near Misses</div><div id="finalNear" class="overlay-stat-value">0</div></div>
+          </div>
+          <button id="restartBtn" class="btn-primary" type="button">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/games/shared/audio.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

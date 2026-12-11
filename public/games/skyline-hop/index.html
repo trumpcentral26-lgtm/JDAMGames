@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skyline Hop</title>
+  <link rel="stylesheet" href="/games/shared/game-base.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <div class="game-hud">
+      <div class="hud-group">
+        <div class="hud-stat"><span class="hud-label">Distance</span><span id="scoreVal" class="hud-value">0 m</span></div>
+        <div class="hud-stat"><span class="hud-label">Air Dash</span><span id="dashVal" class="hud-value">Ready</span></div>
+      </div>
+      <div class="hud-actions">
+        <div class="hud-stat"><span class="hud-label">Best</span><span id="bestVal" class="hud-value">0 m</span></div>
+        <button id="pauseBtn" class="hud-btn" type="button">Pause</button>
+        <button id="muteBtn" class="hud-btn" type="button">Sound On</button>
+      </div>
+    </div>
+
+    <div class="stage-wrap">
+      <canvas id="canvas" class="game-canvas"></canvas>
+
+      <div class="touch-controls">
+        <button id="touchJump" class="touch-btn" type="button">Jump</button>
+        <button id="touchDash" class="touch-btn" type="button">Air Dash</button>
+      </div>
+
+      <div id="titleOverlay" class="overlay">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Action · Rooftop Parkour</div>
+          <h1 class="overlay-title">Skyline Hop</h1>
+          <p class="overlay-desc">Leap across suspended dusk rooftops. Use double-jump (Space/Up) and horizontal Air Dash (Shift/E) to clear wide gaps and hit orange spring pads.</p>
+          <button id="startBtn" class="btn-primary" type="button">Start Run</button>
+        </div>
+      </div>
+
+      <div id="pauseOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 class="overlay-title">Paused</h2>
+          <p class="overlay-desc">Press P or resume to continue your rooftop sprint.</p>
+          <button id="resumeBtn" class="btn-primary" type="button">Resume</button>
+        </div>
+      </div>
+
+      <div id="overOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Run Ended</div>
+          <h2 class="overlay-title">Missed the Ledge</h2>
+          <div class="overlay-stats">
+            <div><div class="overlay-stat-label">Distance</div><div id="finalScore" class="overlay-stat-value">0 m</div></div>
+            <div><div class="overlay-stat-label">Best Run</div><div id="finalBest" class="overlay-stat-value">0 m</div></div>
+          </div>
+          <button id="restartBtn" class="btn-primary" type="button">Run Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/games/shared/audio.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>

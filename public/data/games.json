@@ -1,0 +1,158 @@
+{
+  "catalogVersion": "1.0",
+  "updatedAt": "2026-12-10",
+  "games": [
+    {
+      "id": "apex-drift",
+      "title": "Apex Drift",
+      "category": "Racing",
+      "tagline": "Midnight urban highway weaving with nitro boost and near-miss multipliers.",
+      "description": "Thread through four lanes of midnight expressway traffic at escalating speeds. Chain close overtakes to charge your nitro tank and push your distance record.",
+      "iframeUrl": "/games/apex-drift/index.html",
+      "thumbnail": "/src/assets/images/hero_apex_drift_1796962513131.jpg",
+      "customArt": null,
+      "aspectRatio": "16:9",
+      "featured": true,
+      "duration": "2-5 min",
+      "inputType": "Keyboard & Touch",
+      "controls": [
+        { "keys": "A / D or Left / Right", "action": "Steer lanes" },
+        { "keys": "W / Up or Space", "action": "Activate Nitro Boost" },
+        { "keys": "P", "action": "Pause race" }
+      ]
+    },
+    {
+      "id": "prism-breaker",
+      "title": "Prism Breaker",
+      "category": "Arcade",
+      "tagline": "Precision kinetic brick breaker with multi-ball drops and four hand-tuned stages.",
+      "description": "Deflect a high-velocity chrome orb through layered geometric walls. Catch falling modifiers to split into multi-ball volleys, widen your paddle, or stabilize ball speed.",
+      "iframeUrl": "/games/prism-breaker/index.html",
+      "thumbnail": "/src/assets/images/card_prism_breaker_1796962513947.jpg",
+      "customArt": null,
+      "aspectRatio": "16:9",
+      "featured": true,
+      "duration": "3-8 min",
+      "inputType": "Mouse, Keyboard & Touch",
+      "controls": [
+        { "keys": "Mouse / Touch Drag", "action": "Move paddle" },
+        { "keys": "Left / Right or A / D", "action": "Keyboard paddle control" },
+        { "keys": "Space / Click", "action": "Launch orb" }
+      ]
+    },
+    {
+      "id": "bastion-defense",
+      "title": "Bastion Defense",
+      "category": "Strategy",
+      "tagline": "360-degree armored turret survival against escalating geometric drone waves.",
+      "description": "Hold the central fortress against waves of scouts, dashers, and armored cruisers. Harvest scrap from destroyed drones to upgrade fire rate, cannon caliber, split-shot, and hull plating.",
+      "iframeUrl": "/games/bastion-defense/index.html",
+      "thumbnail": "/src/assets/images/card_bastion_defense_1796962515365.jpg",
+      "customArt": null,
+      "aspectRatio": "16:9",
+      "featured": true,
+      "duration": "5-10 min",
+      "inputType": "Mouse & Keyboard",
+      "controls": [
+        { "keys": "Mouse Aim", "action": "Rotate turret" },
+        { "keys": "Left Click / Auto Toggle", "action": "Fire pulse cannon" },
+        { "keys": "1 / 2 / 3 / 4", "action": "Quick-buy upgrades" }
+      ]
+    },
+    {
+      "id": "skyline-hop",
+      "title": "Skyline Hop",
+      "category": "Action",
+      "tagline": "High-tempo rooftop parkour runner with double jumps, air dashes, and spring pads.",
+      "description": "Sprint across suspended dusk rooftops where timing is everything. Combine variable-height leaps, double jumps, and horizontal air dashes to clear collapsing ledges.",
+      "iframeUrl": "/games/skyline-hop/index.html",
+      "thumbnail": "/src/assets/images/card_skyline_hop_1796962514577.jpg",
+      "customArt": null,
+      "aspectRatio": "16:9",
+      "featured": false,
+      "duration": "2-4 min",
+      "inputType": "Keyboard & Touch",
+      "controls": [
+        { "keys": "Space / W / Up", "action": "Jump & Double Jump" },
+        { "keys": "Shift / E / Right", "action": "Horizontal Air Dash" },
+        { "keys": "P", "action": "Pause run" }
+      ]
+    },
+    {
+      "id": "viper-grid",
+      "title": "Viper Grid",
+      "category": "Arcade",
+      "tagline": "Crisp architectural serpent classic with speed presets, wrap mode, and bonus orbs.",
+      "description": "Navigate a geometric serpent across a precision grid to harvest glowing amber orbs. Switch between classic walled arenas or portal edges and chase timed golden bonuses.",
+      "iframeUrl": "/games/viper-grid/index.html",
+      "thumbnail": "/src/assets/images/card_viper_grid_1796962515053.jpg",
+      "customArt": null,
+      "aspectRatio": "16:9",
+      "featured": false,
+      "duration": "2-6 min",
+      "inputType": "Keyboard & Touch",
+      "controls": [
+        { "keys": "WASD / Arrow Keys", "action": "Steer serpent" },
+        { "keys": "Space", "action": "Pause or restart" },
+        { "keys": "Swipe / D-Pad", "action": "Touch steering" }
+      ]
+    },
+    {
+      "id": "pulse-matrix",
+      "title": "Pulse Matrix",
+      "category": "Reflex",
+      "tagline": "Tactile 4x4 illuminated pad blitz measuring reaction speed, streaks, and accuracy.",
+      "description": "Strike illuminated vermilion and ivory pads before their decay timers close. Chain consecutive hits for high-speed multipliers and track your average reaction time in milliseconds.",
+      "iframeUrl": "/games/pulse-matrix/index.html",
+      "thumbnail": "/src/assets/images/card_pulse_matrix_1796962515997.jpg",
+      "customArt": null,
+      "aspectRatio": "16:9",
+      "featured": true,
+      "duration": "1-3 min",
+      "inputType": "Mouse, Keyboard & Touch",
+      "controls": [
+        { "keys": "Click / Tap Pads", "action": "Strike active targets" },
+        { "keys": "1-4 / Q-R / A-F / Z-V", "action": "Direct 4x4 keyboard mapping" },
+        { "keys": "R", "action": "Instant rematch" }
+      ]
+    },
+    {
+      "id": "grid-2048",
+      "title": "2048 Studio",
+      "category": "Puzzle",
+      "tagline": "Silky tile-merging numbers puzzle with single-step undo and endless mode.",
+      "description": "Slide matching powers of two together on a clean 4x4 board to forge the 2048 tile and beyond. Includes a responsive undo step, keyboard controls, and touch swipe support.",
+      "iframeUrl": "/games/grid-2048/index.html",
+      "thumbnail": null,
+      "customArt": "svg-2048",
+      "aspectRatio": "16:9",
+      "featured": false,
+      "duration": "5-15 min",
+      "inputType": "Keyboard & Swipe",
+      "controls": [
+        { "keys": "Arrow Keys / WASD", "action": "Slide tiles" },
+        { "keys": "Z", "action": "Undo last move" },
+        { "keys": "Swipe", "action": "Touch slide" }
+      ]
+    },
+    {
+      "id": "minefield",
+      "title": "Minefield",
+      "category": "Puzzle",
+      "tagline": "Tactical logic sweeper with safe first clicks, chord clearing, and three board sizes.",
+      "description": "Deduce hidden hazards across Easy, Medium, and Hard grids using numerical adjacency clues. Features guaranteed safe opening clicks, chord clearing, and a dedicated flag mode.",
+      "iframeUrl": "/games/minefield/index.html",
+      "thumbnail": null,
+      "customArt": "svg-minefield",
+      "aspectRatio": "16:9",
+      "featured": false,
+      "duration": "3-12 min",
+      "inputType": "Mouse & Touch",
+      "controls": [
+        { "keys": "Left Click", "action": "Reveal tile or chord clear" },
+        { "keys": "Right Click / F Mode", "action": "Place or remove flag" },
+        { "keys": "R", "action": "Reset board" }
+      ]
+    }
+  ]
+}

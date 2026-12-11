@@ -1,0 +1,49 @@
+.upgrade-dock {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  padding: 6px;
+  background: rgba(20, 24, 31, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  z-index: 5;
+  max-width: calc(100% - 24px);
+  overflow-x: auto;
+}
+
+.upg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1b2029;
+  color: #f4f5f7;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms ease, border-color 140ms ease, opacity 140ms ease;
+}
+
+.upg-btn:hover:not(:disabled) {
+  background: #252d3a;
+  border-color: rgba(255, 77, 46, 0.55);
+}
+
+.upg-btn:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.upg-cost {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: #f59e0b;
+  font-weight: 600;
+}

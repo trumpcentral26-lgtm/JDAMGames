@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bastion Defense</title>
+  <link rel="stylesheet" href="/games/shared/game-base.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <div class="game-hud">
+      <div class="hud-group">
+        <div class="hud-stat"><span class="hud-label">Wave</span><span id="waveVal" class="hud-value">1</span></div>
+        <div class="hud-stat"><span class="hud-label">Hull</span><span id="hullVal" class="hud-value">100 / 100</span></div>
+        <div class="hud-stat"><span class="hud-label">Scrap</span><span id="scrapVal" class="hud-value">0</span></div>
+        <div class="hud-stat"><span class="hud-label">Score</span><span id="scoreVal" class="hud-value">0</span></div>
+      </div>
+      <div class="hud-actions">
+        <button id="autoBtn" class="hud-btn active" type="button">Auto-Fire On</button>
+        <button id="pauseBtn" class="hud-btn" type="button">Pause</button>
+        <button id="muteBtn" class="hud-btn" type="button">Sound On</button>
+      </div>
+    </div>
+
+    <div class="stage-wrap">
+      <canvas id="canvas" class="game-canvas"></canvas>
+
+      <div class="upgrade-dock" aria-label="Fortress Upgrades">
+        <button id="upgRate" class="upg-btn" type="button"><span>1. Fire Rate</span><span id="costRate" class="upg-cost">30</span></button>
+        <button id="upgPower" class="upg-btn" type="button"><span>2. Power</span><span id="costPower" class="upg-cost">35</span></button>
+        <button id="upgMulti" class="upg-btn" type="button"><span>3. Split Shot</span><span id="costMulti" class="upg-cost">75</span></button>
+        <button id="upgRepair" class="upg-btn" type="button"><span>4. Repair +30</span><span id="costRepair" class="upg-cost">40</span></button>
+      </div>
+
+      <div id="titleOverlay" class="overlay">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Strategy · 360° Turret Survival</div>
+          <h1 class="overlay-title">Bastion Defense</h1>
+          <p class="overlay-desc">Aim with your mouse to hold the central bastion against drone waves. Spend scrap on upgrades at the bottom dock or press keys 1–4.</p>
+          <button id="startBtn" class="btn-primary" type="button">Deploy Turret</button>
+        </div>
+      </div>
+
+      <div id="pauseOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <h2 class="overlay-title">Paused</h2>
+          <p class="overlay-desc">Defense grid on standby.</p>
+          <button id="resumeBtn" class="btn-primary" type="button">Resume</button>
+        </div>
+      </div>
+
+      <div id="overOverlay" class="overlay hidden">
+        <div class="overlay-card">
+          <div class="overlay-kicker">Fortress Breached</div>
+          <h2 class="overlay-title">Bastion Fallen</h2>
+          <div class="overlay-stats">
+            <div><div class="overlay-stat-label">Final Score</div><div id="finalScore" class="overlay-stat-value">0</div></div>
+            <div><div class="overlay-stat-label">Wave Reached</div><div id="finalWave" class="overlay-stat-value">1</div></div>
+          </div>
+          <button id="restartBtn" class="btn-primary" type="button">Play Again</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="/games/shared/audio.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
